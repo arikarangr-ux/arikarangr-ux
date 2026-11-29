@@ -40,6 +40,6 @@ INTERFACES Embedded C · AUTOSAR · CAN/UDS · AWS · Python
 
 **📫 Find me**
 
-[LinkedIn](https://www.linkedin.com/in/arikaran-gr) · [Portfolio](https://ecu-datasheet--arikarangr554.replit.app) · [Photography](https://arikaran-lens.netlify.app)
+[LinkedIn](https://www.linkedin.com/in/arikaran-gr) · [Portfolio](https://arikarangr-ux.github.io) · [Photography](https://arikaran-lens.netlify.app)
 
 *Open to embedded, automotive and medical IoT roles in India and Europe.*
